@@ -1,25 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Henry Krupp | AI Infrastructure Product Leader & DevOps Engineer</title>
-    <meta name="description" content="Henry Krupp - Senior DevOps Engineer and AI Infrastructure Product Leader in Switzerland. 40+ Azure environments for Fortune 500 clients, creator of MCP Memory Service (1.9k+ stars) and the iOS apps SecondBrain Pro and MIDI Shimmer.">
-    <meta name="author" content="Henry Krupp">
-    <link rel="canonical" href="https://doobidoo.github.io/">
-
-    <meta property="og:type" content="profile">
-    <meta property="og:url" content="https://doobidoo.github.io/">
-    <meta property="og:title" content="Henry Krupp | AI Infrastructure Product Leader & DevOps Engineer">
-    <meta property="og:description" content="Azure infrastructure at Fortune 500 scale, plus open-source AI memory: MCP Memory Service (1.9k+ stars), SecondBrain Pro and MIDI Shimmer on the App Store.">
-    <meta property="og:image" content="https://avatars.githubusercontent.com/u/5000709?s=400&v=4">
-
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Henry Krupp | AI Infrastructure Product Leader & DevOps Engineer">
-    <meta name="twitter:description" content="Azure infrastructure at Fortune 500 scale, plus open-source AI memory: MCP Memory Service (1.9k+ stars), SecondBrain Pro and MIDI Shimmer on the App Store.">
-    <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/5000709?s=400&v=4">
-
-    <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Henry Krupp | MCP Memory Service, iOS apps and Azure</title>
+<meta name="description" content="Henry Krupp builds memory for AI agents, voice capture on Apple Watch and a MIDI synthesizer for iOS. Explore his work in open source and Azure infrastructure.">
+<meta name="author" content="Henry Krupp">
+<link rel="canonical" href="https://doobidoo.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://doobidoo.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Henry Krupp · Software and infrastructure">
+<meta name="twitter:description" content="Explore MCP Memory Service, SecondBrain Pro and MIDI Shimmer.">
+<meta name="twitter:image" content="https://doobidoo.github.io/portfolio-henry.png">
+<script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
@@ -44,1089 +38,296 @@
       ]
     }
     </script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            scroll-behavior: smooth;
-            background-color: #0f172a;
-            color: #f8fafc;
-        }
-        
-        .gradient-text {
-            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-        }
-        
-        .card-hover {
-            transition: all 0.3s ease;
-        }
-        
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
-        }
-        
-        .nav-link {
-            position: relative;
-        }
-        
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: -2px;
-            left: 0;
-            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
-            transition: width 0.3s ease;
-        }
-        
-        .nav-link:hover::after {
-            width: 100%;
-        }
-        
-        .active-nav::after {
-            width: 100%;
-        }
-        
-        .hero-bg {
-            background: radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.1) 0%, rgba(0, 0, 0, 0) 50%),
-                        radial-gradient(circle at 90% 80%, rgba(139, 92, 246, 0.1) 0%, rgba(0, 0, 0, 0) 50%);
-        }
-        
-        .skill-badge {
-            transition: all 0.3s ease;
-        }
-        
-        .skill-badge:hover {
-            transform: scale(1.05);
-            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
-        }
-        
-        .project-card {
-            background: rgba(15, 23, 42, 0.7);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.3s ease;
-        }
-        
-        .project-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
-            border-color: rgba(59, 130, 246, 0.5);
-        }
-        
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -38px;
-            top: 0;
-            width: 16px;
-            height: 16px;
-            border-radius: 50%;
-            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
-        }
-        
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: -30px;
-            top: 0;
-            height: 100%;
-            width: 2px;
-            background: rgba(255, 255, 255, 0.1);
-        }
-        
-        .contact-input {
-            background: rgba(15, 23, 42, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.3s ease;
-        }
-        
-        .contact-input:focus {
-            outline: none;
-            border-color: #3b82f6;
-            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
-        }
-        
-        @keyframes float {
-            0%, 100% {
-                transform: translateY(0);
-            }
-            50% {
-                transform: translateY(-10px);
-            }
-        }
-        
-        .floating {
-            animation: float 6s ease-in-out infinite;
-        }
-    </style>
+<meta property="og:title" content="Henry Krupp · Software and infrastructure">
+<meta property="og:description" content="Explore MCP Memory Service, SecondBrain Pro and MIDI Shimmer.">
+<meta property="og:image" content="https://doobidoo.github.io/portfolio-henry.png">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#101419;--ink:#f7f5ef;--dim:#b5bfc9;--mint:#80e3c7;--line:#333c43;--mono:ui-monospace,'SFMono-Regular',Menlo,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif}
+a{color:inherit;text-decoration:none}
+button{background:none;color:inherit;font:inherit;cursor:pointer;border:0}
+:focus-visible{outline:3px solid #ffd797;outline-offset:5px}
+a:hover,summary:hover{color:var(--mint)}
+.skip{position:absolute;left:-500px;top:8px;z-index:10;padding:10px;background:#151b23}
+.skip:focus{left:10px}
+.wrap{width:min(1160px,89%);margin:auto}
+header,nav,.brand,.actions,.links,.section-title,.bar,footer,.controls{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+header{min-height:78px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-size:21px;font-weight:650;letter-spacing:-.7px;gap:12px}
+.brand svg{width:34px;color:var(--mint)}
+nav{gap:34px;font-size:15px}
+#toggle{display:none}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:600;line-height:1.08;letter-spacing:-.023em}
+h1{font-size:clamp(46px,5.15vw,74px);margin:23px 0 24px;line-height:1.035;letter-spacing:-.028em;word-spacing:.02em}
+em{color:var(--mint);font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em}
+h2{font-size:clamp(34px,3.2vw,51px)}
+h3{font-size:28px}
+p{color:var(--dim)}
+small,.label,.location,.tech{font:12px/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase}
+.label{color:var(--mint)}
+.location{display:flex;gap:12px;align-items:center;color:#ced5df}
+.location:before{content:'';width:16px;height:16px;background:linear-gradient(white,white) center/10px 3px no-repeat,linear-gradient(white,white) center/3px 10px no-repeat,#da3937;border-radius:3px}
+.hero{display:grid;grid-template-columns:1.7fr 1fr;align-items:center;gap:4%;padding:clamp(52px,5.35vw,82px) 0}
+.hero p{font-size:clamp(17px,1.35vw,20px);max-width:56ch;line-height:1.55}
+.actions{margin-top:32px;gap:26px;font-size:15px;font-weight:600}
+.cta{background:var(--mint);color:#10221f;border-radius:8px;padding:14px 21px;display:inline-flex;gap:14px;align-items:center}
+.cta:hover{color:#081b12;background:#a4f9dc}
+.arrow{display:inline-block;margin-left:5px}
+.portrait{position:relative;display:grid;place-items:center;aspect-ratio:1;width:100%;max-width:425px;justify-self:end}
+.portrait img,.portrait svg{position:absolute;width:100%;display:block}
+.portrait img{width:76%;border-radius:50%}
+section:not(.hero),footer{border-top:1px solid var(--line);padding:44px 0 64px}
+.section-title,footer{justify-content:space-between}
+.section-title{margin-bottom:32px}
+.section-title a,footer{font-size:15px;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+article{background:#171d24;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:215px;display:grid;place-items:center;position:relative;overflow:hidden}
+.art>svg{width:100%;height:100%;position:absolute}
+.memory{background:radial-gradient(ellipse at 50% 56%,#1c615b,#10272a 83%)}
+.device{background:linear-gradient(145deg,#172c53,#3866a6)}
+.phone,.watch{display:block;position:absolute;border:4px solid #6f7a8d;box-shadow:0 12px 26px #02081780}
+.phone{width:48%;max-width:183px;left:17%;top:12%;border-radius:26px}
+.watch{width:29%;max-width:110px;left:57%;top:30%;border:5px solid #aab0be;border-radius:27%;transform:rotate(7deg)}
+.music{background:linear-gradient(155deg,#301b38,#552744 52%,#2d182e)}
+.text{padding:26px;display:flex;flex-direction:column;flex:1}
+.tech{font-size:11px;letter-spacing:.05em;color:var(--mint);margin-bottom:13px}
+.text p{font-size:16px;margin:14px 0 22px}
+.links{margin-top:auto;font-size:15px;gap:18px;font-weight:550}
+.links a:first-child,.under{color:var(--mint)}
+.links a:hover,.under:hover{text-decoration:underline;text-underline-offset:4px}
+.controls{gap:8px}
+.controls button{border-radius:7px;background:#302b39;border:1px solid #685066;padding:9px 12px;font-size:14px}
+.controls button:hover,.controls button[aria-pressed=true]{background:#f5bcc8;color:#241227}
+.text .note{font-size:13px;line-height:1.45;color:#c4bdd0;margin:10px 0 23px}
+.split{display:grid;grid-template-columns:2fr 3fr;gap:6%}
+.split h2{margin:16px 0 22px}
+.split p+p{margin-top:1em}
+details{margin-top:24px;border-block:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600}
+dl{margin-bottom:0}
+dt{color:var(--mint);font:13px var(--mono);margin:22px 0 6px}
+dd{color:var(--dim);margin:0}
+footer{padding:28px 0 36px}
+#contact .actions{margin-top:0;align-self:center;justify-content:flex-end}
+#contact{align-items:center}
+#contact p{max-width:38ch}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.playing .wave{animation:pulse 1.6s ease-in-out infinite alternate;transform-origin:center}@keyframes pulse{from{transform:scaleY(.75)}to{transform:scaleY(1.15)}}}
+@media(max-width:1060px){.text{padding:19px}.grid{gap:14px}.art{height:185px}.links{gap:14px}.controls button{font-size:13px;padding:9px}.split{grid-template-columns:1fr 1.4fr}.hero{gap:2%}}
+@media(max-width:930px){.grid{grid-template-columns:1fr}article{display:grid;grid-template-columns:39% 61%}.art{height:100%}.text{padding:25px}.watch{width:34%}.phone{width:60%;left:9%}#contact .actions{gap:15px}}
+@media(max-width:740px){.hero,.split{display:block}.hero{position:relative;padding:44px 0 48px}.hero h1{margin-top:35px;font-size:clamp(36px,8.85vw,58px)}.portrait{position:absolute;right:0;top:15px;width:80px}.hero p{font-size:16px}.location{font-size:10px}.actions{font-size:14px;gap:16px;margin-top:25px}.cta{padding:13px 15px;gap:5px}.split h2{margin-top:12px}section:not(.hero){padding:40px 0}.section-title{gap:8px;margin-bottom:24px}.section-title a{font-size:14px}#contact .actions{margin-top:22px;justify-content:flex-start}header{min-height:68px;gap:0}.brand{min-height:68px;font-size:18px}.brand svg{width:28px}nav{width:100%;gap:0;justify-content:space-between;padding:4px 0 20px;font-size:14px}.js #toggle{display:block;padding:10px 0 10px 10px;font-size:15px}.js #toggle[aria-expanded=false]+nav{display:none}}
+@media(max-width:620px){article{display:flex}.grid{gap:24px}.art{height:198px}.text{padding:23px}.phone{width:48%;left:15%}.watch{width:29%}.hero h1{line-height:1.09}.location{letter-spacing:.05em}.section-title h2{font-size:30px}.section-title a{font-size:13px}.label{font-size:11px}.hero p{line-height:1.5}.portrait{top:13px}.links a{padding:6px 0}.actions{gap:15px}}
+@media(max-width:370px){.location{font-size:9px}.hero h1{font-size:33px}.portrait{width:66px;top:18px}.actions{font-size:13px;gap:12px}.cta{padding:11px}.text{padding:18px}nav{font-size:13px}}
+[hidden]{display:none!important}
+#contact { align-items: start; }
+#contact-form, #contact-form label, .pair { display: grid; min-width: 0; gap: 16px; }
+#contact-form label { gap: 6px; font-size: 15px; font-weight: 550; }
+.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+input, textarea {
+  color: var(--ink);
+  background: #171d24;
+  border: 1px solid #63717b;
+  border-radius: 8px;
+  padding: 11px 13px;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, sans-serif;
+  width: 100%;
+  min-width: 0;
+}
+textarea { resize: vertical; }
+#contact .form-note, #contact #form-status { font-size: 14px; max-width: none; margin: 0; }
+#contact-form button { justify-self: start; font: 600 15px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; }
+#contact-form button:disabled { opacity: .75; cursor: progress; }
+#form-status { color: var(--mint); }
+#form-status[data-error] { color: #ffbdad; }
+#form-status:empty { display: none; }
+@media (max-width: 740px) { #contact-form { margin-top: 26px; } }
+@media (max-width: 540px) { .pair { grid-template-columns: 1fr; } }
+</style>
 </head>
-<body class="min-h-screen">
-    <!-- Navigation -->
-    <nav class="fixed w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-800">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16 items-center">
-                <div class="flex-shrink-0 flex items-center">
-                    <span class="text-xl font-bold gradient-text">Henry Krupp</span>
-                </div>
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-center space-x-8">
-                        <a href="#home" class="nav-link text-slate-300 hover:text-white px-3 py-2 text-sm font-medium">Home</a>
-                        <a href="#about" class="nav-link text-slate-300 hover:text-white px-3 py-2 text-sm font-medium">About</a>
-                        <a href="#skills" class="nav-link text-slate-300 hover:text-white px-3 py-2 text-sm font-medium">Skills</a>
-                        <a href="#projects" class="nav-link text-slate-300 hover:text-white px-3 py-2 text-sm font-medium">Projects</a>
-                        <a href="#experience" class="nav-link text-slate-300 hover:text-white px-3 py-2 text-sm font-medium">Experience</a>
-                        <a href="#contact" class="nav-link text-slate-300 hover:text-white px-3 py-2 text-sm font-medium">Contact</a>
-                    </div>
-                </div>
-                <div class="md:hidden">
-                    <button id="mobile-menu-button" class="text-slate-300 hover:text-white focus:outline-none">
-                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Mobile menu -->
-        <div id="mobile-menu" class="md:hidden hidden bg-slate-900/95 backdrop-blur-md">
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="#home" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Home</a>
-                <a href="#about" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">About</a>
-                <a href="#skills" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Skills</a>
-                <a href="#projects" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Projects</a>
-                <a href="#experience" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Experience</a>
-                <a href="#contact" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white">Contact</a>
-            </div>
-        </div>
-    </nav>
+<body>
+<a href="#home" class="skip">Skip to content</a>
+<div class="wrap">
+<header>
+<a class="brand" href="#home"><svg viewBox="0 0 37 27" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M3 2V25M3 13H15M15 2V25M22 2V25M35 2L23 13 35 25"/></svg>Henry Krupp</a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#projects">Work</a><a href="#experience">About</a><a href="#contact">Contact</a><a href="https://github.com/doobidoo">GitHub ↗</a></nav>
+</header>
+<main id="home">
+<section class="hero">
+<div><div class="location">Based in Switzerland</div>
+<h1>I build memory for<br>AI agents and apps<br>for <em>people.</em></h1>
+<p>I maintain MCP Memory Service. At Data Migration International, I work on Azure infrastructure and SAP migrations. I also make iOS apps for capturing ideas and playing music.</p>
+<div class="actions"><a class="cta" href="https://mcpmemory.services/demo/">Try the memory demo <span class="arrow">↗</span></a><a href="#projects">Explore my apps <span class="arrow">↓</span></a></div></div>
+<div class="portrait"><img src="portfolio-henry.png" alt="Illustrated portrait of Henry Krupp in a cap and blue sunglasses" width="400" height="400" style="height:auto">
+<svg aria-hidden="true" viewBox="0 0 400 400" fill="none"><circle cx="200" cy="200" r="167" stroke="#577069" stroke-dasharray="2 6"/><path d="M24 214A177 177 0 0 1 335 86M376 189A177 177 0 0 1 77 327" stroke="#52625e"/><circle cx="335" cy="86" r="6" fill="#80e3c7"/><circle cx="77" cy="327" r="4" fill="#ffcd93"/><path d="M29 289h22m-11-11v22M340 298h15m-7-7v15" stroke="#80e3c7" stroke-width="2"/></svg></div>
+</section>
+<section id="projects">
+<div class="section-title"><h2>Selected work</h2><a href="https://github.com/doobidoo?tab=repositories">All repositories ↗</a></div>
+<div class="grid">
+<article><div class="art memory" aria-hidden="true"><svg viewBox="0 0 360 210" fill="none"><g stroke="#96ecd4" stroke-opacity=".47"><path d="M175 102L118 58"/><path d="M175 102L239 56"/><path d="M175 102L129 159"/><path d="M175 102L181 23"/><path d="M175 102L145 95"/><path d="M175 102L197 60"/><path d="M175 102L176 147"/><path d="M118 58L80 116"/><path d="M118 58L43 63"/><path d="M118 58L181 23"/><path d="M118 58L145 95"/><path d="M118 58L95 29"/><path d="M118 58L197 60"/><path d="M239 56L181 23"/><path d="M239 56L300 34"/><path d="M239 56L270 95"/><path d="M239 56L197 60"/><path d="M245 147L206 184"/><path d="M245 147L315 122"/><path d="M245 147L270 95"/><path d="M245 147L289 160"/><path d="M245 147L176 147"/><path d="M129 159L80 116"/><path d="M129 159L54 170"/><path d="M129 159L206 184"/><path d="M129 159L145 95"/><path d="M129 159L99 193"/><path d="M129 159L176 147"/><path d="M80 116L43 63"/><path d="M80 116L54 170"/><path d="M80 116L145 95"/><path d="M80 116L31 127"/><path d="M80 116L99 193"/><path d="M43 63L31 127"/><path d="M43 63L95 29"/><path d="M54 170L31 127"/><path d="M54 170L99 193"/><path d="M206 184L176 147"/><path d="M181 23L145 95"/><path d="M181 23L197 60"/><path d="M315 122L329 181"/><path d="M315 122L270 95"/><path d="M315 122L289 160"/><path d="M300 34L270 95"/><path d="M329 181L289 160"/><path d="M145 95L197 60"/><path d="M145 95L176 147"/><path d="M270 95L289 160"/><path d="M270 95L197 60"/></g><circle cx="175" cy="102" r="17" fill="#82ffe0" opacity=".11"/><circle cx="175" cy="102" r="12" fill="#c0ffed"/><circle cx="118" cy="58" r="12" fill="#82ffe0" opacity=".11"/><circle cx="118" cy="58" r="7" fill="#c0ffed"/><circle cx="239" cy="56" r="11" fill="#82ffe0" opacity=".11"/><circle cx="239" cy="56" r="6" fill="#68cdb5"/><circle cx="245" cy="147" r="13" fill="#82ffe0" opacity=".11"/><circle cx="245" cy="147" r="8" fill="#c0ffed"/><circle cx="129" cy="159" r="10" fill="#82ffe0" opacity=".11"/><circle cx="129" cy="159" r="5" fill="#68cdb5"/><circle cx="80" cy="116" r="13" fill="#82ffe0" opacity=".11"/><circle cx="80" cy="116" r="8" fill="#c0ffed"/><circle cx="43" cy="63" r="8" fill="#82ffe0" opacity=".11"/><circle cx="43" cy="63" r="3" fill="#68cdb5"/><circle cx="54" cy="170" r="9" fill="#82ffe0" opacity=".11"/><circle cx="54" cy="170" r="4" fill="#68cdb5"/><circle cx="206" cy="184" r="8" fill="#82ffe0" opacity=".11"/><circle cx="206" cy="184" r="3" fill="#68cdb5"/><circle cx="181" cy="23" r="8" fill="#82ffe0" opacity=".11"/><circle cx="181" cy="23" r="3" fill="#68cdb5"/><circle cx="315" cy="122" r="10" fill="#82ffe0" opacity=".11"/><circle cx="315" cy="122" r="5" fill="#68cdb5"/><circle cx="300" cy="34" r="9" fill="#82ffe0" opacity=".11"/><circle cx="300" cy="34" r="4" fill="#68cdb5"/><circle cx="329" cy="181" r="8" fill="#82ffe0" opacity=".11"/><circle cx="329" cy="181" r="3" fill="#68cdb5"/><circle cx="145" cy="95" r="8" fill="#82ffe0" opacity=".11"/><circle cx="145" cy="95" r="3" fill="#68cdb5"/><circle cx="270" cy="95" r="8" fill="#82ffe0" opacity=".11"/><circle cx="270" cy="95" r="3" fill="#68cdb5"/><circle cx="31" cy="127" r="8" fill="#82ffe0" opacity=".11"/><circle cx="31" cy="127" r="3" fill="#68cdb5"/><circle cx="95" cy="29" r="8" fill="#82ffe0" opacity=".11"/><circle cx="95" cy="29" r="3" fill="#68cdb5"/><circle cx="99" cy="193" r="8" fill="#82ffe0" opacity=".11"/><circle cx="99" cy="193" r="3" fill="#68cdb5"/><circle cx="289" cy="160" r="8" fill="#82ffe0" opacity=".11"/><circle cx="289" cy="160" r="3" fill="#68cdb5"/><circle cx="197" cy="60" r="8" fill="#82ffe0" opacity=".11"/><circle cx="197" cy="60" r="3" fill="#68cdb5"/><circle cx="176" cy="147" r="9" fill="#82ffe0" opacity=".11"/><circle cx="176" cy="147" r="4" fill="#68cdb5"/></svg></div>
+<div class="text"><div class="tech">Open source / Python</div><h3>MCP Memory Service</h3>
+<p>Why did we rule out that approach? Save the decision once and find it again in another coding session, even if you switch tools.</p>
+<div class="links"><a href="https://mcpmemory.services/demo/">Try the demo ↗</a><a href="https://github.com/doobidoo/mcp-memory-service">Source code ↗</a></div></div></article>
+<article><div class="art device"><img class="phone" src="portfolio-phone.png" alt="Quick Capture in SecondBrain Pro on iPhone"><img class="watch" src="portfolio-watch.png" alt="Speak Now screen on Apple Watch"></div>
+<div class="text"><div class="tech">iPhone / iPad / Apple Watch</div><h3>SecondBrain Pro</h3>
+<p>Record an idea on your watch while you’re walking. Find it on your phone later, even if you can’t remember the exact words.</p>
+<div class="links"><a href="https://apps.apple.com/app/id6757423935" aria-label="SecondBrain Pro on the App Store">App Store ↗</a><a href="https://secondbrain-pro.netlify.app/">See how it works ↗</a></div></div></article>
+<article id="shimmer"><div class="art music" aria-hidden="true"><svg viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice"><g class="wave" fill="none" stroke-width="1.25"><path opacity="0.24" stroke="#dd91f5" d="M-5 110 Q40 70 90 105 T175 50 S235 220 276 107 S330 74 369 109"/><path opacity="0.25837837837837835" stroke="#dd91f5" d="M-5 110 Q40 71.6 90 108.49416958263899 T175 52 S235 216 276 112.41012573210602 S330 75 369 109"/><path opacity="0.27675675675675676" stroke="#dd91f5" d="M-5 110 Q40 73.2 90 111.95342657782714 T175 54 S235 212 276 117.71002838064398 S330 76 369 109"/><path opacity="0.2951351351351351" stroke="#dd91f5" d="M-5 110 Q40 74.8 90 115.34320723314688 T175 56 S235 208 276 122.79173048973598 S330 77 369 109"/><path opacity="0.31351351351351353" stroke="#dd91f5" d="M-5 110 Q40 76.4 90 118.62964198080277 T175 58 S235 204 276 127.5517001076356 S330 78 369 109"/><path opacity="0.3318918918918919" stroke="#dd91f5" d="M-5 110 Q40 78 90 121.77989385114711 T175 60 S235 200 276 131.8929600927837 S330 79 369 109"/><path opacity="0.35027027027027025" stroke="#dd91f5" d="M-5 110 Q40 79.6 90 124.76248656882623 T175 62 S235 196 276 135.72706387557582 S330 80 369 109"/><path opacity="0.36864864864864866" stroke="#dd91f5" d="M-5 110 Q40 81.2 90 127.54761905331918 T175 64 S235 192 276 138.97589742270006 S330 81 369 109"/><path opacity="0.387027027027027" stroke="#dd91f5" d="M-5 110 Q40 82.8 90 130.1074631814833 T175 66 S235 188 276 141.5732706917627 S330 82 369 109"/><path opacity="0.4054054054054054" stroke="#dd91f5" d="M-5 110 Q40 84.4 90 132.41644183696192 T175 68 S235 184 276 143.46626615273402 S330 83 369 109"/><path opacity="0.4237837837837838" stroke="#dd91f5" d="M-5 110 Q40 86 90 134.45148446827636 T175 70 S235 180 276 144.6163169021407 S330 84 369 109"/><path opacity="0.4421621621621622" stroke="#dd91f5" d="M-5 110 Q40 87.6 90 136.19225760215025 T175 72 S235 176 276 144.99999240506799 S330 85 369 109"/><path opacity="0.4605405405405405" stroke="#dd91f5" d="M-5 110 Q40 89.2 90 137.62136800885293 T175 74 S235 172 276 144.6094758566732 S330 86 369 109"/><path opacity="0.4789189189189189" stroke="#dd91f5" d="M-5 110 Q40 90.8 90 138.72453648960175 T175 76 S235 168 276 143.45272343769594 S330 87 369 109"/><path opacity="0.4972972972972973" stroke="#dd91f5" d="M-5 110 Q40 92.4 90 139.4907405495961 T175 78 S235 164 276 141.5533022193759 S330 88 369 109"/><path opacity="0.5156756756756757" stroke="#dd91f5" d="M-5 110 Q40 94 90 139.9123245311419 T175 80 S235 160 276 138.9499100202195 S330 89 369 109"/><path opacity="0.534054054054054" stroke="#dd91f5" d="M-5 110 Q40 95.6 90 139.98507610645268 T175 82 S235 156 276 135.695586996803 S330 90 369 109"/><path opacity="0.5524324324324325" stroke="#dd91f5" d="M-5 110 Q40 97.2 90 139.7082683658364 T175 84 S235 152 276 131.85663503125065 S330 91 369 109"/><path opacity="0.5708108108108108" stroke="#dd91f5" d="M-5 110 Q40 98.8 90 139.08466708073684 T175 86 S235 148 276 127.51126693122447 S330 92 369 109"/><path opacity="0.5891891891891892" stroke="#dd91f5" d="M-5 110 Q40 100.4 90 138.1205030690595 T175 88 S235 144 276 122.74801296292162 S330 93 369 109"/><path opacity="0.6075675675675676" stroke="#ffb18f" d="M-5 110 Q40 102 90 136.82540993889887 T175 90 S235 140 276 117.66391718154556 S330 94 369 109"/><path opacity="0.625945945945946" stroke="#ffb18f" d="M-5 110 Q40 103.6 90 135.21232783271057 T175 92 S235 136 276 112.36256030627496 S330 95 369 109"/><path opacity="0.6443243243243244" stroke="#ffb18f" d="M-5 110 Q40 105.2 90 133.29737413368565 T175 94 S235 132 276 106.95194942064566 S330 96 369 109"/><path opacity="0.6627027027027027" stroke="#ffb18f" d="M-5 110 Q40 106.80000000000001 90 131.0996824261852 T175 96 S235 128 276 101.54231749249091 S330 97 369 109"/><path opacity="0.681081081081081" stroke="#ffb18f" d="M-5 110 Q40 108.4 90 128.64121131929028 T175 98 S235 124 276 96.2438775448743 S330 98 369 109"/><path opacity="0.6994594594594594" stroke="#ffb18f" d="M-5 110 Q40 110 90 125.94652504363847 T175 100 S235 120 276 91.164577233367 S330 99 369 109"/><path opacity="0.7178378378378378" stroke="#ffb18f" d="M-5 110 Q40 111.6 90 123.04254801375124 T175 102 S235 116 276 86.40789957674261 S330 100 369 109"/><path opacity="0.7362162162162162" stroke="#ffb18f" d="M-5 110 Q40 113.2 90 119.95829580818405 T175 104 S235 112 276 82.07075464785595 S330 101 369 109"/><path opacity="0.7545945945945947" stroke="#ffb18f" d="M-5 110 Q40 114.80000000000001 90 116.72458525545667 T175 106 S235 108 276 78.24150517829872 S330 102 369 109"/><path opacity="0.7729729729729731" stroke="#ffb18f" d="M-5 110 Q40 116.4 90 113.37372652248939 T175 108 S235 104 276 74.99816630213357 S330 103 369 109"/><path opacity="0.7913513513513514" stroke="#ffb18f" d="M-5 110 Q40 118 90 109.93920028209536 T175 110 S235 100 276 72.40681611619026 S330 104 369 109"/><path opacity="0.8097297297297298" stroke="#ffb18f" d="M-5 110 Q40 119.6 90 106.45532318516517 T175 112 S235 96 276 70.52024943934036 S330 105 369 109"/><path opacity="0.8281081081081081" stroke="#ffb18f" d="M-5 110 Q40 121.2 90 102.9569049800347 T175 114 S235 92 276 69.37690219835825 S330 106 369 109"/><path opacity="0.8464864864864865" stroke="#ffb18f" d="M-5 110 Q40 122.80000000000001 90 99.47890070498632 T175 116 S235 88 276 69.00006835436984 S330 107 369 109"/><path opacity="0.8648648648648649" stroke="#ffb18f" d="M-5 110 Q40 124.4 90 96.0560614290609 T175 118 S235 84 276 69.39742532382236 S330 108 369 109"/><path opacity="0.8832432432432432" stroke="#ffb18f" d="M-5 110 Q40 126 90 92.72258703086331 T175 120 S235 80 276 70.56087756280074 S330 109 369 109"/><path opacity="0.9016216216216216" stroke="#ffb18f" d="M-5 110 Q40 127.6 90 89.51178448468016 T175 122 S235 76 276 72.46672150142243 S330 110 369 109"/><path opacity="0.92" stroke="#ffb18f" d="M-5 110 Q40 129.2 90 86.45573506820273 T175 124 S235 72 276 75.07612846802314 S330 111 369 109"/></g></svg></div>
+<div class="text"><div class="tech">iOS / Core MIDI</div><h3>MIDI Shimmer</h3>
+<p>Plug in a MIDI keyboard and turn a simple chord into a shimmering pad.</p>
+<div class="controls" role="group" aria-label="Compare a C major seventh chord with and without shimmer" hidden><button type="button" data-tone="dry" aria-pressed="false">Play dry</button><button type="button" data-tone="wet" aria-pressed="false">Play shimmer</button></div>
+<p id="soundNote" class="note" hidden>Browser simulation of the effect.</p>
+<div class="links"><a href="https://apps.apple.com/app/id6783504776" aria-label="MIDI Shimmer on the App Store">App Store ↗</a><a href="https://fancy-fable-hxzf.here.now/">Support ↗</a></div></div></article>
+</div></section>
+<section class="split" id="infrastructure">
+<div><span id="skills" class="label">Infrastructure / Azure</span><h2>One customer,<br>one Terraform state.</h2></div><div>
+<p>One Terraform repository managed more than 30 virtual machines across several customers. Before a change, I had to consider what else shared the same state.</p>
+<p>I split the state by customer. Now a deployment can target one customer’s infrastructure, with a JSON configuration describing the machines and networking it needs.</p>
+<p><a class="under" href="https://github.com/doobidoo/azure-sftp-automation">Another example of my Azure work ↗</a></p>
+</div></section>
+<section class="split" id="experience"><!-- Career and education -->
+<div><span id="about" class="label">About Henry</span><h2>From tools to voice.</h2></div>
+<div><p>I started out making steel moulds and studied ceramic engineering. Years later, in Seoul, I led a team testing speech recognition at Nuance. Today I use voice input in an app designed for the moment you have an idea and both hands are busy.</p>
+<p>In Switzerland, I work on cloud infrastructure and SAP migrations at Data Migration International. In August 2026, I received the company’s AI Pioneer Award.</p>
+<details><summary>Experience and education</summary>
+<dl><dt>2022 – Present</dt><dd>Senior Technical Consultant and DevOps Engineer, Data Migration International AG. Azure, Terraform, SAP data migration and coaching at company hackathons.</dd>
+<dt>2014 – 2022</dt><dd>Enterprise integration and project management. EDI, electronic invoices and automation for European customers.</dd>
+<dt>2010 – 2014</dt><dd>Seoul, South Korea. English teaching, IT consulting and speech recognition testing at Nuance.</dd>
+<dt>1992 – 2009</dt><dd>Business systems, medical ordering software, SAP reporting and training across nine countries.</dd>
+<dt>Training and education</dt><dd>Toolmaking, followed by a Dipl.-Ing. (FH) in Ceramic Technology in 1992. Later studies in e-business and data science.</dd></dl>
+</details>
+</div></section>
+<section class="split" id="contact">
+  <div>
+    <span class="label">Contact</span>
+    <h2>Get in touch</h2>
+    <p>Tell me about a project or ask a question about one of my apps.</p>
+    <p><a class="under" href="https://www.linkedin.com/in/heinrich-krupp-a94a205/">Connect on LinkedIn ↗</a></p>
+  </div>
+  <form id="contact-form" action="https://formspree.io/f/mrebnwpj" method="post">
+    <div class="pair">
+      <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
+      <label for="email">Your email<input id="email" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <label for="subject">Subject<input id="subject" name="subject" required></label>
+    <label for="message">Message<textarea id="message" name="message" rows="5" required></textarea></label>
+    <p class="form-note">All fields are required. Your message goes to Henry via <a class="under" href="https://formspree.io/legal/privacy-policy/">Formspree</a>.</p>
+    <button type="submit" class="cta">Send message</button>
+    <p role="status" id="form-status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+<footer><span>© 2026 Henry Krupp</span><a href="#home">Back to top ↑</a></footer>
+</div>
+<script>
+const toggle=document.querySelector('#toggle'), nav=document.querySelector('#nav');
+function menu(open){
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.textContent=open?'Close':'Menu';
+}
+toggle.onclick=()=>menu(toggle.getAttribute('aria-expanded')!=='true');
+nav.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && toggle.getAttribute('aria-expanded')==='true'){
+    menu(false);toggle.focus();
+  }
+});
+document.documentElement.classList.add('js');
+const soundNote=document.querySelector('#soundNote'), controls=document.querySelector('.controls');
+const card=document.querySelector('#shimmer');
+let sound, active, timer, output;
+function stopChord(){
+  clearTimeout(timer);
+  if(!active)return;
+  const gain=output.gain,now=sound.currentTime,old=output;
+  gain.cancelScheduledValues(now);
+  gain.setTargetAtTime(0,now,.012);
+  setTimeout(()=>old.disconnect(),120);
+  active.setAttribute('aria-pressed','false');
+  active.textContent=active.dataset.tone==='dry'?'Play dry':'Play shimmer';
+  active=null;
+  card.classList.remove('playing');
+}
+async function playChord(button){
+  const same=button===active;
+  stopChord();
+  if(same)return;
+  try {
+    sound??=new AudioContext();
+    if(sound.state==='suspended')await sound.resume();
+    stopChord();
+    const wet=button.dataset.tone==='wet', start=sound.currentTime+.025;
+    output=sound.createGain();
+    output.gain.value=.12;
+    output.connect(sound.destination);
+    function voice(hz,delay,amplitude,attack,length){
+      const osc=sound.createOscillator(),env=sound.createGain(),t=start+delay;
+      osc.frequency.value=hz;
+      env.gain.setValueAtTime(0,t);
+      env.gain.linearRampToValueAtTime(amplitude,t+attack);
+      env.gain.exponentialRampToValueAtTime(.0001,t+length);
+      osc.connect(env).connect(output);
+      osc.start(t);osc.stop(t+length+.01);
+    }
+    [130.813,196,246.942,329.628].forEach((f,i)=>{
+      voice(f,i*.04,.56,.045,2.2);voice(f*2,i*.04,.12,.02,1.5);
+      if(wet)for(let n=0;n<6;n++){
+        const ratio=[1,2,2,4,2,4][n];
+        voice(f*ratio*(1+(n%2?1:-1)*.002),i*.04+.16*n,.16/(1+n*.4),.44,4.45);
+      }
+    });
+    active=button;
+    active.setAttribute('aria-pressed','true');
+    active.textContent=wet?'Stop shimmer':'Stop dry';
+    card.classList.add('playing');
+    timer=setTimeout(stopChord,wet?5500:2500);
+  }catch{
+    stopChord();soundNote.textContent='Audio playback is unavailable in this browser.';
+  }
+}
+if(window.AudioContext){
+  controls.hidden=false;soundNote.hidden=false;
+  controls.querySelectorAll('button').forEach(button=>button.onclick=()=>playChord(button));
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopChord()});
+}
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-bg min-h-screen flex items-center pt-16">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-            <div class="flex flex-col md:flex-row items-center justify-between">
-                <div class="md:w-1/2 mb-10 md:mb-0">
-                    <h1 class="text-4xl md:text-6xl font-bold mb-4">Hi, I'm <span class="gradient-text">Henry</span></h1>
-                    <h2 class="text-2xl md:text-3xl font-medium text-slate-300 mb-6">Senior DevOps Engineer &rarr; AI Infrastructure Product Leader</h2>
-                    <p class="text-lg text-slate-400 mb-8 max-w-lg">
-                        Building production AI systems for Fortune 500 clients at scale. Managing 40+ Azure environments for Siemens, BMW Group, Mercedes-Benz Bank, Bosch and Hilti, among 50+ enterprise customers. Creator of MCP Memory Service (<span class="js-star-count">1.9k</span>+ stars) &mdash; used by developers worldwide to give AI persistent memory.
-                    </p>
-                    <div class="flex space-x-4">
-                        <a href="#projects" class="px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 rounded-md text-white font-medium hover:opacity-90 transition duration-300">
-                            View My Work
-                        </a>
-                        <a href="#contact" class="px-6 py-3 border border-slate-600 rounded-md text-white font-medium hover:bg-slate-800/50 transition duration-300">
-                            Contact Me
-                        </a>
-                    </div>
-                    <div class="mt-8 flex space-x-4">
-                        <a href="https://github.com/doobidoo" target="_blank" class="text-slate-400 hover:text-white transition duration-300">
-                            <i class="fab fa-github text-2xl"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/heinrich-krupp-a94a205/" target="_blank" class="text-slate-400 hover:text-white transition duration-300">
-                            <i class="fab fa-linkedin text-2xl"></i>
-                        </a>
-                        <a href="https://twitter.com/y_c_t_y_e" target="_blank" class="text-slate-400 hover:text-white transition duration-300">
-                            <i class="fab fa-twitter text-2xl"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="md:w-1/2 flex justify-center">
-                    <div class="relative w-64 h-64 md:w-80 md:h-80">
-                        <div class="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full opacity-20 blur-3xl"></div>
-                        <div class="relative rounded-full overflow-hidden border-4 border-slate-700 floating">
-                            <img src="https://avatars.githubusercontent.com/u/5000709?s=400&u=9d76b7bc57ad8c1e6ecb780cfb1431af0790619f&v=4" alt="Henry Krupp" class="w-full h-full object-cover">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Production Impact Metrics -->
-    <section class="py-12 bg-slate-800/50 border-y border-slate-700">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-                <div>
-                    <div class="text-3xl md:text-4xl font-bold gradient-text">40+</div>
-                    <p class="text-slate-400 text-sm mt-1">Azure Environments</p>
-                </div>
-                <div>
-                    <div class="text-3xl md:text-4xl font-bold gradient-text"><span class="js-star-count">1.9k</span>+</div>
-                    <p class="text-slate-400 text-sm mt-1">GitHub Stars</p>
-                </div>
-                <div>
-                    <div class="text-3xl md:text-4xl font-bold gradient-text">99.9%</div>
-                    <p class="text-slate-400 text-sm mt-1">Uptime SLA</p>
-                </div>
-                <div>
-                    <div class="text-3xl md:text-4xl font-bold gradient-text">60%</div>
-                    <p class="text-slate-400 text-sm mt-1">API Cost Reduction</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-slate-900">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold mb-4"><span class="gradient-text">About</span> Me</h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mb-6"></div>
-                <p class="text-slate-400 max-w-2xl mx-auto">
-                    Get to know more about who I am and what I do
-                </p>
-            </div>
-            
-            <div class="flex flex-col md:flex-row items-center gap-12">
-                <div class="md:w-1/3 flex justify-center">
-                    <div class="relative">
-                        <div class="absolute -inset-4 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl opacity-20 blur-xl"></div>
-                        <img src="https://avatars.githubusercontent.com/u/5000709?s=400&u=9d76b7bc57ad8c1e6ecb780cfb1431af0790619f&v=4" alt="Henry Krupp" class="relative rounded-2xl w-full max-w-xs border-2 border-slate-700">
-                    </div>
-                </div>
-                
-                <div class="md:w-2/3 mt-8 md:mt-0">
-                    <h3 class="text-2xl font-bold mb-6">Who am I?</h3>
-                    <p class="text-slate-400 mb-6">
-                        I build production AI infrastructure that solves real enterprise problems at Fortune 500 scale. As a Senior Technical Consultant at Data Migration International AG in Switzerland, I manage 40+ Azure environments, architect multi-tenant Terraform deployments, and lead enterprise SAP data migrations. On the AI side, my open-source memory architecture has <span class="js-star-count">1.9k</span>+ GitHub stars and is used by developers worldwide, reducing context loss and cutting LLM API costs by 60%. I also develop iOS/watchOS apps and autonomous agent frameworks.
-                    </p>
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-                        <div class="flex items-start">
-                            <div class="mr-4 mt-1">
-                                <div class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center">
-                                    <i class="fas fa-cloud text-blue-500"></i>
-                                </div>
-                            </div>
-                            <div>
-                                <h4 class="font-bold mb-2">DevOps & Cloud Architecture</h4>
-                                <p class="text-slate-400 text-sm">
-                                    Azure infrastructure management, Terraform/IaC, CI/CD pipelines, and Infrastructure as Code with multi-tenant architectures.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start">
-                            <div class="mr-4 mt-1">
-                                <div class="w-8 h-8 rounded-full bg-purple-500/20 flex items-center justify-center">
-                                    <i class="fas fa-mobile-alt text-purple-500"></i>
-                                </div>
-                            </div>
-                            <div>
-                                <h4 class="font-bold mb-2">iOS/watchOS Development</h4>
-                                <p class="text-slate-400 text-sm">
-                                    Building native iOS and watchOS applications with Swift and SwiftUI, including voice transcription and AI integration.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start">
-                            <div class="mr-4 mt-1">
-                                <div class="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center">
-                                    <i class="fas fa-exchange-alt text-green-500"></i>
-                                </div>
-                            </div>
-                            <div>
-                                <h4 class="font-bold mb-2">Enterprise Integration</h4>
-                                <p class="text-slate-400 text-sm">
-                                    SAP data migrations with JiVS, database migrations for Fortune 500 clients, and enterprise software operations.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start">
-                            <div class="mr-4 mt-1">
-                                <div class="w-8 h-8 rounded-full bg-yellow-500/20 flex items-center justify-center">
-                                    <i class="fas fa-brain text-yellow-500"></i>
-                                </div>
-                            </div>
-                            <div>
-                                <h4 class="font-bold mb-2">AI & Memory Systems</h4>
-                                <p class="text-slate-400 text-sm">
-                                    Semantic memory architectures, autonomous agent frameworks, vector databases, and multi-agent AI systems.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="flex flex-wrap gap-4">
-                        <a href="#contact" class="px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 rounded-md text-white font-medium hover:opacity-90 transition duration-300">
-                            Contact Me
-                        </a>
-                        <a href="https://www.linkedin.com/in/heinrich-krupp-a94a205/" target="_blank" class="px-6 py-3 border border-slate-600 rounded-md text-white font-medium hover:bg-slate-800/50 transition duration-300">
-                            <i class="fab fa-linkedin mr-2"></i>LinkedIn Profile
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="py-20 bg-slate-800/50">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold mb-4">My <span class="gradient-text">Skills</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mb-6"></div>
-                <p class="text-slate-400 max-w-2xl mx-auto">
-                    The technologies and tools I work with
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-                <!-- Cloud & DevOps -->
-                <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700 card-hover">
-                    <div class="flex items-center mb-4">
-                        <div class="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center mr-3">
-                            <i class="fas fa-cloud text-blue-500"></i>
-                        </div>
-                        <h3 class="font-bold">Cloud & DevOps</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm">Azure</span>
-                        <span class="skill-badge px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm">Terraform</span>
-                        <span class="skill-badge px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm">Infrastructure as Code</span>
-                        <span class="skill-badge px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm">Docker</span>
-                        <span class="skill-badge px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm">CI/CD</span>
-                        <span class="skill-badge px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm">NGINX</span>
-                        <span class="skill-badge px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm">Azure Monitor</span>
-                    </div>
-                </div>
-
-                <!-- Mobile Development -->
-                <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700 card-hover">
-                    <div class="flex items-center mb-4">
-                        <div class="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center mr-3">
-                            <i class="fas fa-mobile-alt text-purple-500"></i>
-                        </div>
-                        <h3 class="font-bold">Mobile Development</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge px-3 py-1 bg-purple-500/10 text-purple-400 rounded-full text-sm">Swift</span>
-                        <span class="skill-badge px-3 py-1 bg-purple-500/10 text-purple-400 rounded-full text-sm">SwiftUI</span>
-                        <span class="skill-badge px-3 py-1 bg-purple-500/10 text-purple-400 rounded-full text-sm">Xcode</span>
-                        <span class="skill-badge px-3 py-1 bg-purple-500/10 text-purple-400 rounded-full text-sm">iOS</span>
-                        <span class="skill-badge px-3 py-1 bg-purple-500/10 text-purple-400 rounded-full text-sm">watchOS</span>
-                        <span class="skill-badge px-3 py-1 bg-purple-500/10 text-purple-400 rounded-full text-sm">Voice Transcription</span>
-                    </div>
-                </div>
-
-                <!-- AI & Memory Systems -->
-                <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700 card-hover">
-                    <div class="flex items-center mb-4">
-                        <div class="w-10 h-10 rounded-full bg-green-500/20 flex items-center justify-center mr-3">
-                            <i class="fas fa-brain text-green-500"></i>
-                        </div>
-                        <h3 class="font-bold">AI & Memory</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-sm">Multi-Agent Systems</span>
-                        <span class="skill-badge px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-sm">LLM Integration</span>
-                        <span class="skill-badge px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-sm">Vector Databases</span>
-                        <span class="skill-badge px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-sm">SQLite-vec</span>
-                        <span class="skill-badge px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-sm">Semantic Search</span>
-                        <span class="skill-badge px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-sm">MCP Servers</span>
-                    </div>
-                </div>
-
-                <!-- Enterprise & Integration -->
-                <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700 card-hover">
-                    <div class="flex items-center mb-4">
-                        <div class="w-10 h-10 rounded-full bg-yellow-500/20 flex items-center justify-center mr-3">
-                            <i class="fas fa-exchange-alt text-yellow-500"></i>
-                        </div>
-                        <h3 class="font-bold">Enterprise & Integration</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge px-3 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-sm">JiVS</span>
-                        <span class="skill-badge px-3 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-sm">SAP RFC/HSDT</span>
-                        <span class="skill-badge px-3 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-sm">SQL Server</span>
-                        <span class="skill-badge px-3 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-sm">Database Migrations</span>
-                        <span class="skill-badge px-3 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-sm">ETL Processes</span>
-                        <span class="skill-badge px-3 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-sm">DokuWiki</span>
-                    </div>
-                </div>
-
-                <!-- Programming Languages -->
-                <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700 card-hover">
-                    <div class="flex items-center mb-4">
-                        <div class="w-10 h-10 rounded-full bg-red-500/20 flex items-center justify-center mr-3">
-                            <i class="fas fa-code text-red-500"></i>
-                        </div>
-                        <h3 class="font-bold">Programming</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="skill-badge px-3 py-1 bg-red-500/10 text-red-400 rounded-full text-sm">Python</span>
-                        <span class="skill-badge px-3 py-1 bg-red-500/10 text-red-400 rounded-full text-sm">TypeScript</span>
-                        <span class="skill-badge px-3 py-1 bg-red-500/10 text-red-400 rounded-full text-sm">JavaScript</span>
-                        <span class="skill-badge px-3 py-1 bg-red-500/10 text-red-400 rounded-full text-sm">PowerShell</span>
-                        <span class="skill-badge px-3 py-1 bg-red-500/10 text-red-400 rounded-full text-sm">PHP</span>
-                        <span class="skill-badge px-3 py-1 bg-red-500/10 text-red-400 rounded-full text-sm">SQL</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="py-20 bg-slate-900">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold mb-4">My <span class="gradient-text">Projects</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mb-6"></div>
-                <p class="text-slate-400 max-w-2xl mx-auto">
-                    Some of my featured AI and integration projects
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Project 1: SecondBrain -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="SecondBrain iOS/watchOS" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">SecondBrain Pro</h3>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">Swift</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">SwiftUI</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">watchOS</span>
-                                <span class="px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded-full text-xs">Apple Intelligence</span>
-                                <span class="px-2 py-1 bg-orange-500/20 text-orange-400 rounded-full text-xs">App Store</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            Shipping on the App Store: capture thoughts by voice on iPhone, iPad and Apple Watch, with on-device speech recognition and Apple Intelligence chat over your own memories. Free tier stores locally, Standard adds iCloud sync, Premium runs a private Cloudflare Workers backend (D1, Vectorize, Workers AI) with 15 MCP tools for Claude Desktop, Claude Code and Cursor.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <a href="https://apps.apple.com/app/id6757423935" target="_blank" class="text-blue-500 hover:text-blue-400 text-sm font-medium flex items-center">
-                                View on the App Store <i class="fas fa-external-link-alt ml-2"></i>
-                            </a>
-                            <a href="https://secondbrain-pro.netlify.app/" target="_blank" class="text-slate-400 hover:text-white" title="SecondBrain Pro website">
-                                <i class="fas fa-globe"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: MIDI Shimmer -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48 bg-gradient-to-br from-purple-600/40 via-slate-900 to-blue-600/40 flex items-center justify-center">
-                        <i class="fas fa-sliders-h text-6xl text-slate-200/70"></i>
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">MIDI Shimmer</h3>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">Swift</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">AVAudioEngine</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">CoreMIDI</span>
-                                <span class="px-2 py-1 bg-orange-500/20 text-orange-400 rounded-full text-xs">App Store</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            Native iOS synthesizer with a dual-path shimmer reverb. Connects over Bluetooth LE or USB-C MIDI at ultra-low latency, ships 28 hand-crafted presets across Pads, Keys, Strings, Brass and Synth, and does live chord detection with history. Built on AVAudioEngine and CoreMIDI with no external dependencies.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <a href="https://apps.apple.com/app/id6783504776" target="_blank" class="text-blue-500 hover:text-blue-400 text-sm font-medium flex items-center">
-                                View on the App Store <i class="fas fa-external-link-alt ml-2"></i>
-                            </a>
-                            <a href="https://fancy-fable-hxzf.here.now/" target="_blank" class="text-slate-400 hover:text-white" title="MIDI Shimmer support">
-                                <i class="fas fa-life-ring"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: MCP Memory Service -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="mcp-memory-logo.jpg" alt="MCP Memory Service" class="w-full h-full object-contain bg-slate-900 transition-transform duration-500 hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">MCP Memory Service</h3>
-                            <a href="https://github.com/doobidoo/mcp-memory-service/stargazers" target="_blank" class="inline-block mt-1">
-                                <img src="https://img.shields.io/github/stars/doobidoo/mcp-memory-service?style=flat-square&logo=github&label=stars&color=eab308&labelColor=1e293b" alt="GitHub stars for mcp-memory-service" class="h-5">
-                            </a>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">Python</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">SQLite-vec</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">Sentence Transformers</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            Persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and 25+ AI applications. REST API, knowledge graph, and autonomous consolidation. 60% API cost reduction through semantic caching.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <a href="https://mcpmemory.services" target="_blank" class="text-blue-500 hover:text-blue-400 text-sm font-medium flex items-center">
-                                View Project <i class="fas fa-external-link-alt ml-2"></i>
-                            </a>
-                            <a href="https://github.com/doobidoo/mcp-memory-service" class="text-slate-400 hover:text-white">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 3: MCP Context Provider -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="MCP Context Provider" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">MCP Context Provider</h3>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">TypeScript</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">MCP</span>
-                                <span class="px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded-full text-xs">Node.js</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">Context Management</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            A static MCP server that provides AI models with persistent tool context, preventing context loss between chats. This server automatically loads and injects tool-specific rules, syntax preferences, and best practices at Claude Desktop startup.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <a href="https://github.com/doobidoo/MCP-Context-Provider" target="_blank" class="text-blue-500 hover:text-blue-400 text-sm font-medium flex items-center">
-                                View Project <i class="fas fa-external-link-alt ml-2"></i>
-                            </a>
-                            <a href="https://github.com/doobidoo/MCP-Context-Provider" target="_blank" class="text-slate-400 hover:text-white">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
-                <!-- Project 4: SHODH-Cloudflare Memory Service -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="SHODH-Cloudflare Memory" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">SHODH-Cloudflare Memory</h3>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">TypeScript</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">Cloudflare Workers</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">D1</span>
-                                <span class="px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded-full text-xs">Vectorize</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            Experimental memory backend for the SecondBrain app. MCP server providing semantic memory storage and retrieval on Cloudflare infrastructure. Serves as a testbed for new memory techniques and backend for iOS/watchOS integration.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <a href="https://github.com/doobidoo/shodh-cloudflare" class="text-blue-500 hover:text-blue-400 text-sm font-medium flex items-center">
-                                View Project <i class="fas fa-external-link-alt ml-2"></i>
-                            </a>
-                            <a href="https://github.com/doobidoo/shodh-cloudflare" class="text-slate-400 hover:text-white">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5: Azure Infrastructure Automation Platform -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://images.unsplash.com/photo-1620825937374-87fc7d6bddc2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Azure Infrastructure Automation Platform" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">Azure IaC Automation Platform</h3>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">Terraform</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">Azure</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">GitHub Actions</span>
-                                <span class="px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded-full text-xs">NGINX</span>
-                                <span class="px-2 py-1 bg-red-500/20 text-red-400 rounded-full text-xs">Multi-Tenant</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            Enterprise-grade Infrastructure as Code platform managing 40+ Azure environments across multiple regions and customers. Refactored monolithic Terraform repo (30+ VMs) into multi-state architecture organized by customer, enabling API-driven deployments via JSON configuration. Automated workflow provisions Azure VMs, networking, monitoring, and automatically configures NGINX Proxy Manager with Let's Encrypt SSL certificates to expose JiVS IMP web applications.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <span class="text-slate-500 text-sm font-medium flex items-center">
-                                <i class="fas fa-lock mr-2"></i> Private Repository
-                            </span>
-                            <span class="text-slate-500">
-                                <i class="fab fa-github"></i>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
-                <!-- Project 7: Claude Memory Context -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" alt="Claude Memory Context" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">Claude Memory Context</h3>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">Python</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">MCP Integration</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">Claude API</span>
-                                <span class="px-2 py-1 bg-slate-500/20 text-slate-300 rounded-full text-xs">Archived</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            A utility to update Claude project instructions with context from your MCP memory service, enhancing AI's contextual awareness.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <a href="https://github.com/doobidoo/claude-memory-context" class="text-blue-500 hover:text-blue-400 text-sm font-medium flex items-center">
-                                View Project <i class="fas fa-external-link-alt ml-2"></i>
-                            </a>
-                            <a href="https://github.com/doobidoo/claude-memory-context" class="text-slate-400 hover:text-white">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 8: Enterprise AI Architecture Decisions -->
-                <div class="project-card rounded-xl overflow-hidden transition-all duration-300">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Enterprise AI Architecture Decisions" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <h3 class="text-xl font-bold text-white">Enterprise AI ADRs</h3>
-                            <div class="flex flex-wrap gap-2 mt-2">
-                                <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs">Architecture</span>
-                                <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs">Fortune 500</span>
-                                <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded-full text-xs">Production ADRs</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-slate-400 mb-4">
-                            Production-tested architecture decisions for enterprise AI at Fortune 500 scale. Covers dual memory architecture, SAP SSL strategy (400x improvement), Terraform state isolation, and AI cost optimization (60% reduction). Real tradeoffs, metrics, and validation.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <span class="text-slate-500 text-sm font-medium flex items-center">
-                                <i class="fas fa-lock mr-2"></i> Private Repository
-                            </span>
-                            <span class="text-slate-500">
-                                <i class="fab fa-github"></i>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="text-center mt-8">
-                <a href="https://github.com/doobidoo" target="_blank" class="inline-flex items-center px-6 py-3 border border-slate-600 rounded-md text-white font-medium hover:bg-slate-800/50 transition duration-300">
-                    <i class="fab fa-github mr-2"></i> View More on GitHub
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="py-20 bg-slate-800/50">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold mb-4">Experience &amp; <span class="gradient-text">Education</span></h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mb-6"></div>
-                <p class="text-slate-400 max-w-2xl mx-auto">
-                    From the shop floor to cloud infrastructure &mdash; the whole path, not just the recent part
-                </p>
-            </div>
-            
-            <div class="relative pl-8">
-                <div class="timeline">
-                    <!-- Experience 1 -->
-                    <div class="timeline-item relative pb-8">
-                        <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700">
-                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
-                                <h3 class="text-xl font-bold">Senior Technical Consultant & DevOps Engineer</h3>
-                                <span class="text-sm text-purple-400 bg-purple-500/20 px-3 py-1 rounded-full">2022 - Present</span>
-                            </div>
-                            <h4 class="text-blue-400 mb-2">Data Migration International AG, Switzerland</h4>
-                            <p class="text-slate-400 mb-4">
-                                Leading Azure cloud infrastructure management, Terraform/IaC implementations, and enterprise SAP data migrations using JiVS. Managing client projects across a portfolio of 50+ enterprise customers &mdash; among them Siemens, BMW Group, VW Group, Mercedes-Benz Bank, Bosch, ZF, Hitachi Energy, Alstom, Merck, Stadler Rail, Hilti, V-ZUG, Syntegon, Vetter Pharma, Viseca and CKW &mdash; on 40+ multi-tenant Azure environments with SIEM/logging via Azure Monitor.
-                            </p>
-                            <p class="text-slate-400 mb-4">
-                                Organizing and coaching DMI hackathons &mdash; including the Davos 2025 event &mdash; driving innovation culture, mentoring cross-functional teams on AI integration, and leading code quality analysis initiatives across the organization.
-                            </p>
-                            <div class="flex items-start gap-3 mb-4 rounded-lg border border-yellow-500/30 bg-yellow-500/10 p-3">
-                                <i class="fas fa-award text-yellow-400 mt-1"></i>
-                                <p class="text-slate-300 text-sm">
-                                    <span class="font-semibold text-yellow-400">AI Pioneer Award 2026</span> &mdash; presented at the DMI Digital Lounge in August 2026, marking Data Migration International's 30th anniversary, in recognition of exceptional performance and commitment.
-                                </p>
-                            </div>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs">Azure</span>
-                                <span class="px-2 py-1 bg-purple-500/10 text-purple-400 rounded-full text-xs">Terraform</span>
-                                <span class="px-2 py-1 bg-green-500/10 text-green-400 rounded-full text-xs">JiVS</span>
-                                <span class="px-2 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-xs">SAP Migrations</span>
-                                <span class="px-2 py-1 bg-red-500/10 text-red-400 rounded-full text-xs">DevOps</span>
-                                <span class="px-2 py-1 bg-indigo-500/10 text-indigo-400 rounded-full text-xs">IaC</span>
-                                <span class="px-2 py-1 bg-orange-500/10 text-orange-400 rounded-full text-xs">Hackathon Coach</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Experience 2 -->
-                    <div class="timeline-item relative pb-8">
-                        <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700">
-                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
-                                <h3 class="text-xl font-bold">AI Research & Development</h3>
-                                <span class="text-sm text-blue-400 bg-blue-500/20 px-3 py-1 rounded-full">2022 - Present</span>
-                            </div>
-                            <h4 class="text-blue-400 mb-2">Independent Projects</h4>
-                            <p class="text-slate-400 mb-4">
-                                Developing AI-powered tools including semantic memory systems, autonomous agent frameworks, and document processing solutions. Creating open-source projects to advance practical AI applications.
-                            </p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs">Python</span>
-                                <span class="px-2 py-1 bg-purple-500/10 text-purple-400 rounded-full text-xs">TypeScript</span>
-                                <span class="px-2 py-1 bg-green-500/10 text-green-400 rounded-full text-xs">LLM Integration</span>
-                                <span class="px-2 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-xs">Vector Databases</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Experience 3 -->
-                    <div class="timeline-item relative pb-8">
-                        <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700">
-                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
-                                <h3 class="text-xl font-bold">Senior Project Manager, EDI &amp; Integration</h3>
-                                <span class="text-sm text-green-400 bg-green-500/20 px-3 py-1 rounded-full">2014 - 2022</span>
-                            </div>
-                            <h4 class="text-blue-400 mb-2">Pranke GmbH, Germany</h4>
-                            <p class="text-slate-400 mb-4">
-                                EDI integration projects on eBiss and eGate for 100+ key accounts and software partners across Europe. Product development for tax-compliant eInvoice PDF/A-3, a customizable EDIFACT validator, an EDI data-stream SaaS for branch-specific ERP systems, and complex XPath mappings for the Global Textile Scheme. Ramp-up and European rollout of eBiss 3, plus the documentation and ediCERT trainings around it.
-                            </p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs">EDI &amp; B2B Integration</span>
-                                <span class="px-2 py-1 bg-purple-500/10 text-purple-400 rounded-full text-xs">EDIFACT / XPath</span>
-                                <span class="px-2 py-1 bg-green-500/10 text-green-400 rounded-full text-xs">eInvoice / XRechnung</span>
-                                <span class="px-2 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-xs">Key Account Management</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Experience 4: Korea -->
-                    <div class="timeline-item relative pb-8">
-                        <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700">
-                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
-                                <h3 class="text-xl font-bold">The Seoul Chapter</h3>
-                                <span class="text-sm text-pink-400 bg-pink-500/20 px-3 py-1 rounded-full">2010 - 2014</span>
-                            </div>
-                            <h4 class="text-blue-400 mb-2">Nuance Communications Korea &middot; Korea Convention Services &middot; self-employed, Seoul</h4>
-                            <p class="text-slate-400 mb-4">
-                                Four years in South Korea, starting as an English teacher and ending as Language Testing Team Leader at Nuance, testing S-Voice speech recognition and building JIRA, ADB and SVN automation plus a Python Tomcat log analyzer to take the repetition out of it. In between: general manager of a medical-travel division built from scratch, and self-employed IT consulting &mdash; WooCommerce payment plugins, web shops, a customized spellchecker. Korean language studies at Hanyang University came earlier, in 2000.
-                            </p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs">Speech Recognition QA</span>
-                                <span class="px-2 py-1 bg-purple-500/10 text-purple-400 rounded-full text-xs">Test Automation</span>
-                                <span class="px-2 py-1 bg-green-500/10 text-green-400 rounded-full text-xs">WordPress / WooCommerce</span>
-                                <span class="px-2 py-1 bg-yellow-500/10 text-yellow-400 rounded-full text-xs">Teaching</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Experience 5 -->
-                    <div class="timeline-item relative pb-8">
-                        <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700">
-                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
-                                <h3 class="text-xl font-bold">Application Engineer &amp; Integration Specialist</h3>
-                                <span class="text-sm text-green-400 bg-green-500/20 px-3 py-1 rounded-full">1992 - 2009</span>
-                            </div>
-                            <h4 class="text-blue-400 mb-2">Synthes &middot; Stratec Medical &middot; Simultan &middot; Tonwerk Lausen</h4>
-                            <p class="text-slate-400 mb-4">
-                                SAP BW reporting, authorization concepts and B2B integration at Synthes, including user training across nine countries. CRM, EDI and mobile hospital ordering at Stratec Medical. ERP extensions for costing, stock and retail at Simultan. And at the start, at Tonwerk Lausen: quality management to DIN ISO 9000, the ceramics laboratory, procurement &mdash; and the IT infrastructure, which is where the materials engineer turned into an IT one.
-                            </p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs">SAP BW / SD / MM</span>
-                                <span class="px-2 py-1 bg-purple-500/10 text-purple-400 rounded-full text-xs">ABAP</span>
-                                <span class="px-2 py-1 bg-green-500/10 text-green-400 rounded-full text-xs">ERP Integration</span>
-                                <span class="px-2 py-1 bg-red-500/10 text-red-400 rounded-full text-xs">Quality Management</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Education: engineering degree -->
-                    <div class="timeline-item relative pb-8">
-                        <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700">
-                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
-                                <h3 class="text-xl font-bold">Dipl.-Ing. (FH), Ceramic Technology</h3>
-                                <span class="text-sm text-blue-400 bg-blue-500/20 px-3 py-1 rounded-full">1988 - 1992</span>
-                            </div>
-                            <h4 class="text-blue-400 mb-2">Fachhochschule Koblenz (today Hochschule Koblenz), Department of Materials Science</h4>
-                            <p class="text-slate-400 mb-4">
-                                German engineering degree in materials science with a focus on ceramic technology &mdash; a four-year programme closed by an industrial thesis written at HTM AG in Biel, Switzerland. Later complemented by E-Business Manager (University of Basel/FHBB, 2004) and Data Science at Johns Hopkins Bloomberg School of Public Health (2014).
-                            </p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs">Materials Science</span>
-                                <span class="px-2 py-1 bg-purple-500/10 text-purple-400 rounded-full text-xs">Ceramic Technology</span>
-                                <span class="px-2 py-1 bg-green-500/10 text-green-400 rounded-full text-xs">Process Engineering</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Craft: toolmaker -->
-                    <div class="timeline-item relative">
-                        <div class="bg-slate-900/70 rounded-xl p-6 border border-slate-700">
-                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
-                                <h3 class="text-xl font-bold">Toolmaker (Stahlformenbau)</h3>
-                                <span class="text-sm text-orange-400 bg-orange-500/20 px-3 py-1 rounded-full">1981 - 1988</span>
-                            </div>
-                            <h4 class="text-blue-400 mb-2">Metzler GmbH, Höhr-Grenzhausen &middot; TWL GmbH, Koblenz &middot; Philippine GmbH, Lahnstein</h4>
-                            <p class="text-slate-400 mb-4">
-                                Apprenticeship and journeyman years building steel moulds and dies &mdash; the trade now called Polymechaniker in Switzerland. Where the habit of measuring twice, documenting the setup and building the jig before the part comes from.
-                            </p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 bg-orange-500/10 text-orange-400 rounded-full text-xs">Precision Manufacturing</span>
-                                <span class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded-full text-xs">Mould &amp; Die Making</span>
-                                <span class="px-2 py-1 bg-green-500/10 text-green-400 rounded-full text-xs">Shop Floor</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-slate-900">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold mb-4"><span class="gradient-text">Contact</span> Me</h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mb-6"></div>
-                <p class="text-slate-400 max-w-2xl mx-auto">
-                    Get in touch for collaborations or just to say hello!
-                </p>
-            </div>
-            
-            <div class="flex flex-col lg:flex-row gap-12">
-                <div class="lg:w-1/2">
-                    <form action="https://formspree.io/f/mrebnwpj" method="POST" class="space-y-6" id="contact-form">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div>
-                                <label for="name" class="block text-sm font-medium text-slate-300 mb-2">Your Name</label>
-                                <input type="text" id="name" name="name" required class="contact-input w-full px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50" placeholder="John Doe">
-                            </div>
-                            <div>
-                                <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Your Email</label>
-                                <input type="email" id="email" name="email" required class="contact-input w-full px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50" placeholder="john@example.com">
-                            </div>
-                        </div>
-                        <div>
-                            <label for="subject" class="block text-sm font-medium text-slate-300 mb-2">Subject</label>
-                            <input type="text" id="subject" name="subject" required class="contact-input w-full px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50" placeholder="Project Inquiry">
-                        </div>
-                        <div>
-                            <label for="message" class="block text-sm font-medium text-slate-300 mb-2">Your Message</label>
-                            <textarea id="message" name="message" rows="5" required class="contact-input w-full px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50" placeholder="Hello, I would like to talk about..."></textarea>
-                        </div>
-                        <button type="submit" class="w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 rounded-md text-white font-medium hover:opacity-90 transition duration-300">
-                            Send Message
-                        </button>
-                        <div id="form-status" class="hidden text-center p-4 rounded-lg"></div>
-                    </form>
-                </div>
-                
-                <div class="lg:w-1/2">
-                    <div class="bg-slate-800/50 rounded-xl p-8 border border-slate-700 h-full">
-                        <h3 class="text-xl font-bold mb-6">Contact Information</h3>
-                        
-                        <div class="space-y-6">
-                            <div class="flex items-start">
-                                <div class="mr-4 mt-1">
-                                    <div class="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center">
-                                        <i class="fas fa-envelope text-blue-500"></i>
-                                    </div>
-                                </div>
-                                <div>
-                                    <h4 class="font-medium text-slate-300 mb-1">Email</h4>
-                                    <a href="mailto:5000709+doobidoo@users.noreply.github.com" class="text-slate-400 hover:text-blue-400 transition duration-300">5000709+doobidoo@users.noreply.github.com</a>
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-start">
-                                <div class="mr-4 mt-1">
-                                    <div class="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
-                                        <i class="fas fa-phone-alt text-purple-500"></i>
-                                    </div>
-                                </div>
-                                <div>
-                                    <h4 class="font-medium text-slate-300 mb-1">Phone</h4>
-                                    <span class="text-slate-400">Available on request</span>
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-start">
-                                <div class="mr-4 mt-1">
-                                    <div class="w-10 h-10 rounded-full bg-green-500/20 flex items-center justify-center">
-                                        <i class="fas fa-map-marker-alt text-green-500"></i>
-                                    </div>
-                                </div>
-                                <div>
-                                    <h4 class="font-medium text-slate-300 mb-1">Location</h4>
-                                    <p class="text-slate-400">undisclosed, Switzerland</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="mt-10">
-                            <h4 class="font-medium text-slate-300 mb-4">Connect with me</h4>
-                            <div class="flex space-x-4">
-                                <a href="https://github.com/doobidoo" target="_blank" class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center text-slate-300 hover:bg-blue-500 hover:text-white transition duration-300">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://www.linkedin.com/in/heinrich-krupp-a94a205/" target="_blank" class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center text-slate-300 hover:bg-blue-600 hover:text-white transition duration-300">
-                                    <i class="fab fa-linkedin-in"></i>
-                                </a>
-                                <a href="https://twitter.com/y_c_t_y_e" target="_blank" class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center text-slate-300 hover:bg-sky-500 hover:text-white transition duration-300">
-                                    <i class="fab fa-twitter"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-slate-900 border-t border-slate-800 py-8">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center text-slate-400">
-                <p>&copy; 2025&ndash;2026 Henry Krupp. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Mobile menu toggle
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                    // Close mobile menu if open
-                    mobileMenu.classList.add('hidden');
-                }
-            });
-        });
-
-        // Active navigation highlighting
-        window.addEventListener('scroll', () => {
-            const sections = document.querySelectorAll('section[id]');
-            const navLinks = document.querySelectorAll('.nav-link');
-
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                const sectionHeight = section.clientHeight;
-                if (scrollY >= (sectionTop - 200)) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            navLinks.forEach(link => {
-                link.classList.remove('active-nav');
-                if (link.getAttribute('href').slice(1) === current) {
-                    link.classList.add('active-nav');
-                }
-            });
-        });
-
-        // Contact form handling
-        const contactForm = document.getElementById('contact-form');
-        const formStatus = document.getElementById('form-status');
-
-        contactForm.addEventListener('submit', async (e) => {
-            e.preventDefault();
-
-            const formData = new FormData(contactForm);
-            const button = contactForm.querySelector('button[type="submit"]');
-            const originalText = button.textContent;
-
-            // Disable button and show loading state
-            button.disabled = true;
-            button.textContent = 'Sending...';
-
-            try {
-                const response = await fetch(contactForm.action, {
-                    method: 'POST',
-                    body: formData,
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                });
-
-                if (response.ok) {
-                    formStatus.className = 'text-center p-4 rounded-lg bg-green-500/20 text-green-400';
-                    formStatus.textContent = 'Thank you! Your message has been sent successfully.';
-                    contactForm.reset();
-                } else {
-                    throw new Error('Form submission failed');
-                }
-            } catch (error) {
-                formStatus.className = 'text-center p-4 rounded-lg bg-red-500/20 text-red-400';
-                formStatus.textContent = 'Oops! There was a problem sending your message. Please try again.';
-            } finally {
-                formStatus.classList.remove('hidden');
-                button.disabled = false;
-                button.textContent = originalText;
-
-                // Hide status message after 5 seconds
-                setTimeout(() => {
-                    formStatus.classList.add('hidden');
-                }, 5000);
-            }
-        });
-
-        // Live star count for MCP Memory Service - same source as the shields.io badge.
-        // The markup carries the last known value, so a failed fetch just leaves it in place.
-        fetch('https://img.shields.io/github/stars/doobidoo/mcp-memory-service.json')
-            .then(response => response.json())
-            .then(data => {
-                if (!data || !data.value) return;
-                document.querySelectorAll('.js-star-count').forEach(el => {
-                    el.textContent = data.value;
-                });
-            })
-            .catch(() => { /* keep the static value */ });
-    </script>
+const form = document.getElementById('contact-form');
+const feedback = document.getElementById('form-status');
+const submit = form.querySelector('button[type="submit"]');
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (submit.disabled) return;
+  const data = new FormData(form);
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 20000);
+  feedback.removeAttribute('data-error');
+  feedback.textContent = '';
+  submit.disabled = true;
+  submit.textContent = 'Sending…';
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      headers: {Accept: 'application/json'},
+      body: data,
+      signal: controller.signal
+    });
+    if (!response.ok) throw new Error('Submission failed');
+    if ([...data].every(([key, value]) => form.elements.namedItem(key).value === value)) {
+      form.reset();
+    }
+    feedback.textContent = 'Thanks! Your message has been sent.';
+  } catch {
+    feedback.setAttribute('data-error', '');
+    feedback.textContent = 'I couldn’t confirm delivery. Your text is still here. Please try again or contact me on LinkedIn.';
+  } finally {
+    clearTimeout(timeout);
+    submit.disabled = false;
+    submit.textContent = 'Send message';
+  }
+});
+form.addEventListener('input', () => { feedback.textContent = ''; });
+</script>
 </body>
 </html>
