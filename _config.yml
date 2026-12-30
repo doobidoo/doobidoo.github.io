@@ -1,0 +1,3 @@
+# Keep index.md as raw Markdown alongside the static index.html.
+optional_front_matter:
+  enabled: false
