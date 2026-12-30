@@ -1,0 +1,18 @@
+# Henry Krupp
+
+> Henry Krupp is a software developer and infrastructure engineer in Switzerland. He maintains MCP Memory Service and builds SecondBrain Pro and MIDI Shimmer.
+
+## Profile
+
+- [Portfolio in Markdown](https://doobidoo.github.io/index.md): Projects, engineering background and contact options.
+- [GitHub profile](https://github.com/doobidoo): Source repositories and open-source work.
+
+## Projects
+
+- [MCP Memory Service](https://mcpmemory.services/llms.txt): Self-hosted memory for AI agents, client setup and documentation.
+- [SecondBrain Pro](https://secondbrain-pro.netlify.app/): Capture, search and storage options for personal notes.
+- [MIDI Shimmer](https://fancy-fable-hxzf.here.now/): iOS synthesizer, MIDI setup and troubleshooting.
+
+## Optional
+
+- [Contact Henry](https://doobidoo.github.io/#contact): Message form and LinkedIn profile.
